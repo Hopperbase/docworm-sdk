@@ -101,7 +101,7 @@ export class DocWorm {
 
   private headers(): Record<string, string> {
     const h: Record<string, string> = { Accept: "application/json" };
-    if (this.apiKey.startsWith("dw_live_")) h["X-API-KEY"] = this.apiKey;
+    if (this.apiKey.startsWith("dw_")) h["X-API-KEY"] = this.apiKey;
     else if (this.apiKey) h["Authorization"] = `Bearer ${this.apiKey}`;
     return h;
   }
@@ -180,7 +180,7 @@ export class DocWorm {
   }
 
   private wsAuthFrame(): Record<string, string> {
-    if (this.apiKey.startsWith("dw_live_")) return { type: "auth", api_key: this.apiKey };
+    if (this.apiKey.startsWith("dw_")) return { type: "auth", api_key: this.apiKey };
     return { type: "auth", token: this.apiKey };
   }
 

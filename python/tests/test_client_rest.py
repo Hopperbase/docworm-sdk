@@ -14,7 +14,7 @@ import httpx
 import pytest
 
 from docworm.client import DocWorm
-from docworm.models import DocumentStatus, UploadResponse, UsageInfo
+from docworm.models import DocumentStatus, Folder, Project, UploadResponse, UsageInfo
 
 
 # ---------------------------------------------------------------------------
@@ -642,3 +642,436 @@ def test_usage_parser_reads_prompt_and_completion_keys():
     assert event.usage.prompt_tokens == 11
     assert event.usage.completion_tokens == 7
     assert event.usage.total_tokens == 18
+
+
+# ---------------------------------------------------------------------------
+# dw_ API key routing
+# ---------------------------------------------------------------------------
+
+
+def _lower_headers(request):
+    return {name.lower(): value for name, value in request.headers.items()}
+
+
+def test_dw_dev_key_sends_x_api_key_and_no_bearer(monkeypatch):
+    recorded = mock_http(
+        monkeypatch,
+        lambda request: json_response(
+            {"documents": []} if request.url.path == "/v1/documents" else {"chats": []}
+        ),
+    )
+    dw = DocWorm(api_key="dw_dev_test", base_url="https://api.example.test")
+
+    dw.list_documents()
+    dw.list_chats()
+
+    assert [r.url.path for r in recorded] == ["/v1/documents", "/v1/chats"]
+    for request in recorded:
+        headers = _lower_headers(request)
+        assert headers["x-api-key"] == "dw_dev_test"
+        assert "authorization" not in headers
+
+
+def test_dw_stage_key_uses_x_api_key(monkeypatch):
+    recorded = mock_http(monkeypatch, lambda request: json_response({"documents": []}))
+    dw = DocWorm(api_key="dw_stage_test", base_url="https://api.example.test")
+
+    dw.list_documents()
+
+    headers = _lower_headers(recorded[0])
+    assert headers["x-api-key"] == "dw_stage_test"
+    assert "authorization" not in headers
+
+
+def test_ws_auth_frame_dw_dev_uses_api_key():
+    dw = DocWorm(api_key="dw_dev_test", base_url="https://api.example.test")
+
+    assert dw._ws_auth_frame() == {"type": "auth", "api_key": "dw_dev_test"}
+
+
+# ---------------------------------------------------------------------------
+# folders
+# ---------------------------------------------------------------------------
+
+
+def test_create_folder_posts_name_and_parses_camel_case(monkeypatch, client):
+    recorded = mock_http(
+        monkeypatch,
+        lambda request: json_response(
+            {
+                "folder": {
+                    "folderId": "folder-1",
+                    "name": "Bench",
+                    "description": "archives",
+                    "indexStatus": "created",
+                    "nFiles": 2,
+                    "nSections": 9,
+                    "totalBytes": 1234,
+                    "buildSeconds": 1.5,
+                }
+            },
+            status_code=201,
+        ),
+    )
+
+    folder = client.create_folder("Bench", description="archives")
+
+    request = recorded[0]
+    assert request.method == "POST"
+    assert request.url.path == "/v1/folders"
+    assert json.loads(request.content) == {
+        "name": "Bench",
+        "description": "archives",
+    }
+    assert isinstance(folder, Folder)
+    assert folder.folder_id == "folder-1"
+    assert folder.name == "Bench"
+    assert folder.index_status == "created"
+    assert (folder.n_files, folder.n_sections, folder.total_bytes) == (2, 9, 1234)
+    assert folder.build_seconds == 1.5
+
+
+def test_get_folder_parses_archives(monkeypatch, client):
+    recorded = mock_http(
+        monkeypatch,
+        lambda request: json_response(
+            {
+                "folder": {
+                    "folderId": "folder-1",
+                    "name": "Bench",
+                    "indexStatus": "ready",
+                    "sourceCounts": {"pdf": 2, "docx": 1},
+                    "processedArchives": 2,
+                    "processedFiles": 3,
+                },
+                "archives": [
+                    {"filename": "a.zip", "path": "archives/a.zip"},
+                    {"filename": "b.tar.gz", "path": "archives/b.tar.gz"},
+                ],
+            }
+        ),
+    )
+
+    folder = client.get_folder("folder-1")
+
+    assert recorded[0].method == "GET"
+    assert recorded[0].url.path == "/v1/folders/folder-1"
+    assert folder.folder_id == "folder-1"
+    assert folder.index_status == "ready"
+    assert folder.source_counts == {"pdf": 2, "docx": 1}
+    assert folder.processed_archives == 2
+    assert folder.processed_files == 3
+    assert folder.archives == [
+        {"filename": "a.zip", "path": "archives/a.zip"},
+        {"filename": "b.tar.gz", "path": "archives/b.tar.gz"},
+    ]
+
+
+def test_list_folders_parses_list(monkeypatch, client):
+    recorded = mock_http(
+        monkeypatch,
+        lambda request: json_response(
+            {
+                "folders": [
+                    {"folderId": "folder-1", "name": "One"},
+                    {"folderId": "folder-2", "name": "Two"},
+                ]
+            }
+        ),
+    )
+
+    folders = client.list_folders()
+
+    assert recorded[0].method == "GET"
+    assert recorded[0].url.path == "/v1/folders"
+    assert [f.folder_id for f in folders] == ["folder-1", "folder-2"]
+    assert all(isinstance(f, Folder) for f in folders)
+
+
+def test_upload_folder_archive_uses_signed_put(monkeypatch, client, tmp_path):
+    archive = tmp_path / "data.zip"
+    archive.write_bytes(b"PK\x03\x04archive-bytes")
+
+    def responder(request):
+        if request.url.host == "signed.example":
+            return httpx.Response(200)
+        return json_response(
+            {
+                "uploads": [
+                    {
+                        "filename": "data.zip",
+                        "path": "archives/data.zip",
+                        "url": "https://signed.example/put/1",
+                    }
+                ]
+            }
+        )
+
+    recorded = mock_http(monkeypatch, responder)
+
+    result = client.upload_folder_archive("folder-1", archive)
+
+    assert recorded[0].method == "POST"
+    assert recorded[0].url.path == "/v1/folders/folder-1/uploads"
+    assert json.loads(recorded[0].content) == {
+        "filenames": ["data.zip"],
+        "content_type": "application/zip",
+    }
+    put = recorded[1]
+    assert put.method == "PUT"
+    assert str(put.url) == "https://signed.example/put/1"
+    assert put.headers["content-type"] == "application/zip"
+    assert put.content == b"PK\x03\x04archive-bytes"
+    assert result == {
+        "filename": "data.zip",
+        "path": "archives/data.zip",
+        "url": "https://signed.example/put/1",
+        "size": len(b"PK\x03\x04archive-bytes"),
+    }
+
+
+def test_upload_folder_archive_falls_back_to_multipart(monkeypatch, client, tmp_path):
+    archive = tmp_path / "x.zip"
+    archive.write_bytes(b"zip-bytes")
+
+    def responder(request):
+        if request.url.path.endswith("/upload"):
+            return json_response(
+                {"filename": "x.zip", "path": "archives/x.zip", "size": 9}
+            )
+        return json_response({"uploads": [{"filename": "x.zip"}]})
+
+    recorded = mock_http(monkeypatch, responder)
+
+    result = client.upload_folder_archive("folder-1", archive)
+
+    assert recorded[1].method == "POST"
+    assert recorded[1].url.path == "/v1/folders/folder-1/upload"
+    assert recorded[1].headers["content-type"].startswith("multipart/form-data")
+    assert b'name="file"; filename="x.zip"' in recorded[1].content
+    assert b"zip-bytes" in recorded[1].content
+    assert result["filename"] == "x.zip"
+    assert result["path"] == "archives/x.zip"
+    assert result["size"] == len(b"zip-bytes")
+
+
+def test_index_folder_posts_to_index(monkeypatch, client):
+    recorded = mock_http(
+        monkeypatch,
+        lambda request: json_response({"status": "building", "folder_id": "folder-1"}),
+    )
+
+    result = client.index_folder("folder-1", force=True)
+
+    request = recorded[0]
+    assert request.method == "POST"
+    assert request.url.path == "/v1/folders/folder-1/index"
+    assert request.url.params.get("force") == "true"
+    assert result == {"status": "building", "folder_id": "folder-1"}
+
+
+def test_wait_for_folder_returns_ready(monkeypatch, client):
+    recorded = mock_http(
+        monkeypatch,
+        lambda request: json_response(
+            {"folder": {"folderId": "folder-1", "indexStatus": "ready"}, "archives": []}
+        ),
+    )
+
+    folder = client.wait_for_folder("folder-1", timeout=5, poll_interval=0)
+
+    assert isinstance(folder, Folder)
+    assert folder.index_status == "ready"
+    assert len(recorded) == 1
+
+
+def test_wait_for_folder_raises_on_failed(monkeypatch, client):
+    mock_http(
+        monkeypatch,
+        lambda request: json_response(
+            {
+                "folder": {
+                    "folderId": "folder-1",
+                    "indexStatus": "failed",
+                    "error": "bad archive",
+                },
+                "archives": [],
+            }
+        ),
+    )
+
+    with pytest.raises(RuntimeError, match="folder index failed: bad archive"):
+        client.wait_for_folder("folder-1", timeout=5, poll_interval=0)
+
+
+def test_warm_folder_posts_to_warm(monkeypatch, client):
+    recorded = mock_http(
+        monkeypatch,
+        lambda request: json_response({"status": "warming", "folder_id": "folder-1"}),
+    )
+
+    result = client.warm_folder("folder-1", timeout=12.5)
+
+    request = recorded[0]
+    assert request.method == "POST"
+    assert request.url.path == "/v1/folders/folder-1/warm"
+    assert result == {"status": "warming", "folder_id": "folder-1"}
+
+
+def test_delete_folder_uses_delete(monkeypatch, client):
+    recorded = mock_http(monkeypatch, lambda request: json_response({"deleted": True}))
+
+    result = client.delete_folder("folder-1")
+
+    assert recorded[0].method == "DELETE"
+    assert recorded[0].url.path == "/v1/folders/folder-1"
+    assert result == {"deleted": True}
+
+
+# ---------------------------------------------------------------------------
+# projects
+# ---------------------------------------------------------------------------
+
+
+def test_create_project_posts_folder_ids(monkeypatch, client):
+    recorded = mock_http(
+        monkeypatch,
+        lambda request: json_response(
+            {
+                "project": {
+                    "projectId": "proj-1",
+                    "name": "Bench",
+                    "folderIds": ["folder-1", "folder-2"],
+                    "allowCrossProjectShare": True,
+                }
+            },
+            status_code=201,
+        ),
+    )
+
+    project = client.create_project(
+        "Bench",
+        description="desc",
+        folder_ids=["folder-1", "folder-2"],
+        allow_cross_project_share=True,
+    )
+
+    request = recorded[0]
+    assert request.method == "POST"
+    assert request.url.path == "/v1/projects"
+    assert json.loads(request.content) == {
+        "name": "Bench",
+        "description": "desc",
+        "folder_ids": ["folder-1", "folder-2"],
+        "allow_cross_project_share": True,
+    }
+    assert isinstance(project, Project)
+    assert project.project_id == "proj-1"
+    assert project.folder_ids == ["folder-1", "folder-2"]
+    assert project.allow_cross_project_share is True
+
+
+def test_get_project_and_list_projects_parse_camel_case(monkeypatch, client):
+    recorded = mock_http(
+        monkeypatch,
+        lambda request: (
+            json_response({"project": {"projectId": "proj-1", "name": "One"}})
+            if request.url.path == "/v1/projects/proj-1"
+            else json_response(
+                {
+                    "projects": [
+                        {"projectId": "proj-1", "name": "One"},
+                        {"projectId": "proj-2", "name": "Two"},
+                    ]
+                }
+            )
+        ),
+    )
+
+    project = client.get_project("proj-1")
+    projects = client.list_projects()
+
+    assert recorded[0].url.path == "/v1/projects/proj-1"
+    assert recorded[1].url.path == "/v1/projects"
+    assert project.project_id == "proj-1"
+    assert project.name == "One"
+    assert [p.project_id for p in projects] == ["proj-1", "proj-2"]
+    assert all(isinstance(p, Project) for p in projects)
+
+
+def test_delete_project_uses_delete(monkeypatch, client):
+    recorded = mock_http(monkeypatch, lambda request: json_response({"deleted": True}))
+
+    result = client.delete_project("proj-1")
+
+    assert recorded[0].method == "DELETE"
+    assert recorded[0].url.path == "/v1/projects/proj-1"
+    assert result == {"deleted": True}
+
+
+# ---------------------------------------------------------------------------
+# query folder/project scopes
+# ---------------------------------------------------------------------------
+
+
+def test_query_sends_folder_id_and_model(monkeypatch, client):
+    recorded = mock_http(
+        monkeypatch,
+        lambda request: json_response(
+            {
+                "answer": "a",
+                "citations": [],
+                "reasoning_traces": [],
+                "sub_questions": [],
+                "nodes_retrieved": 0,
+                "iterations": 0,
+            }
+        ),
+    )
+
+    result = client.query(
+        "what is it?", folder_id="folder-1", model="gemini-2.0", timeout=42
+    )
+
+    body = json.loads(recorded[0].content)
+    assert body["folderId"] == "folder-1"
+    assert body["model"] == "gemini-2.0"
+    assert "file_id" not in body
+    assert "file_ids" not in body
+    assert result.answer == "a"
+
+
+def test_query_sends_project_id(monkeypatch, client):
+    recorded = mock_http(
+        monkeypatch,
+        lambda request: json_response(
+            {
+                "answer": "a",
+                "citations": [],
+                "reasoning_traces": [],
+                "sub_questions": [],
+                "nodes_retrieved": 0,
+                "iterations": 0,
+            }
+        ),
+    )
+
+    client.query("what is it?", project_id="proj-1")
+
+    body = json.loads(recorded[0].content)
+    assert body["projectId"] == "proj-1"
+    assert "file_id" not in body
+    assert "file_ids" not in body
+    assert "folderId" not in body
+
+
+def test_query_rejects_multiple_scopes(monkeypatch, client):
+    recorded = mock_http(monkeypatch, lambda request: json_response({"answer": "a"}))
+
+    with pytest.raises(ValueError, match="at most one of"):
+        client.query("q", file_id="file-1", folder_id="folder-1")
+
+    with pytest.raises(ValueError, match="at most one of"):
+        client.query("q", folder_id="folder-1", project_id="proj-1")
+
+    assert recorded == []

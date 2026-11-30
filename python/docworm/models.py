@@ -285,3 +285,98 @@ def _usage_from_dict(d: Any) -> UsageInfo:
         calls=int(d.get("calls") or 0),
         thinking_tokens=int(d.get("thinking_tokens") or 0),
     )
+
+
+@dataclass
+class Folder:
+    folder_id: str = ""
+    name: str = ""
+    description: str = ""
+    index_status: str = ""
+    workspace_id: str = ""
+    version: str = ""
+    n_files: int = 0
+    n_sections: int = 0
+    total_bytes: int = 0
+    build_seconds: float = 0.0
+    phase: str = ""
+    error: str = ""
+    is_project_folder: bool = False
+    project_id: str = ""
+    created_at: str = ""
+    completed_at: str = ""
+    archives: list[dict] = field(default_factory=list)
+    source_counts: dict[str, int] = field(default_factory=dict)
+    processed_archives: int = 0
+    processed_files: int = 0
+
+
+def folder_from_dict(d: dict) -> Folder:
+    archive_rows = d.get("archives") or []
+    source_counts = d.get("sourceCounts") or d.get("source_counts") or {}
+    if not isinstance(source_counts, dict):
+        source_counts = {}
+    return Folder(
+        folder_id=str(d.get("folder_id") or d.get("folderId") or d.get("id") or ""),
+        name=str(d.get("name") or ""),
+        description=str(d.get("description") or ""),
+        index_status=str(d.get("indexStatus") or d.get("index_status") or ""),
+        workspace_id=str(d.get("workspaceId") or d.get("workspace_id") or ""),
+        version=str(d.get("version") or ""),
+        n_files=int(d.get("nFiles") or d.get("n_files") or 0),
+        n_sections=int(d.get("nSections") or d.get("n_sections") or 0),
+        total_bytes=int(d.get("totalBytes") or d.get("total_bytes") or 0),
+        build_seconds=float(d.get("buildSeconds") or d.get("build_seconds") or 0.0),
+        phase=str(d.get("phase") or ""),
+        error=str(d.get("error") or ""),
+        is_project_folder=bool(
+            d.get("isProjectFolder") or d.get("is_project_folder") or False
+        ),
+        project_id=str(d.get("projectId") or d.get("project_id") or ""),
+        created_at=str(d.get("createdAt") or d.get("created_at") or ""),
+        completed_at=str(d.get("completedAt") or d.get("completed_at") or ""),
+        archives=archive_rows if isinstance(archive_rows, list) else [],
+        source_counts={str(k): int(v or 0) for k, v in source_counts.items()},
+        processed_archives=int(
+            d.get("processedArchives") or d.get("processed_archives") or 0
+        ),
+        processed_files=int(
+            d.get("processedFiles") or d.get("processed_files") or 0
+        ),
+    )
+
+
+@dataclass
+class Project:
+    project_id: str = ""
+    name: str = ""
+    description: str = ""
+    folder_id: str = ""
+    folder_ids: list[str] = field(default_factory=list)
+    status: str = ""
+    source: str = ""
+    allow_cross_project_share: bool = False
+    owner_id: str = ""
+    created_at: str = ""
+    updated_at: str = ""
+
+
+def project_from_dict(d: dict) -> Project:
+    folder_ids = d.get("folderIds") or d.get("folder_ids") or []
+    return Project(
+        project_id=str(d.get("project_id") or d.get("projectId") or d.get("id") or ""),
+        name=str(d.get("name") or ""),
+        description=str(d.get("description") or ""),
+        folder_id=str(d.get("folderId") or d.get("folder_id") or ""),
+        folder_ids=[str(fid) for fid in folder_ids] if isinstance(folder_ids, list) else [],
+        status=str(d.get("status") or ""),
+        source=str(d.get("source") or ""),
+        allow_cross_project_share=bool(
+            d.get("allowCrossProjectShare")
+            or d.get("allow_cross_project_share")
+            or False
+        ),
+        owner_id=str(d.get("ownerId") or d.get("owner_id") or ""),
+        created_at=str(d.get("createdAt") or d.get("created_at") or ""),
+        updated_at=str(d.get("updatedAt") or d.get("updated_at") or ""),
+    )

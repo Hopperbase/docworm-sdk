@@ -1,6 +1,6 @@
 {
   "name": "@docworm/sdk",
-  "version": "0.6.1",
+  "version": "0.7.0",
   "type": "module",
   "description": "DocWorm SDK \u2014 document indexing, knowledge graphs, reasoning RAG, and chat",
   "author": "Hopperbase <dev@docworm.ai>",

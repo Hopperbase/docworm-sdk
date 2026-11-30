@@ -6,6 +6,28 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-11-30
+
+### Added
+- Python `Folder` and `Project` models with `folder_from_dict` /
+  `project_from_dict` parsers, exported from `docworm`.
+- Python folder methods: `create_folder`, `get_folder`, `list_folders`,
+  `rename_folder`, `upload_folder_archive`, `index_folder`,
+  `wait_for_folder` (alias `wait_for_folder_index`), `warm_folder`, and
+  `delete_folder`.
+- Python project methods: `create_project`, `get_project`, `list_projects`,
+  and `delete_project`.
+- `query(...)` accepts `folder_id`, `project_id`, `model`, and `timeout`
+  (default `600`). File, folder, and project scopes are mutually exclusive
+  and raise `ValueError` client-side when more than one is supplied.
+
+### Fixed
+- Python and TypeScript clients now treat any `dw_` API key
+  (`dw_live_`, `dw_dev_`, `dw_stage_`) as an `X-API-KEY` credential over
+  HTTP and as an `api_key` WebSocket auth frame, instead of only
+  `dw_live_`. `dw_dev_` keys previously fell through to a Bearer token and
+  were rejected with a 401.
+
 ## [0.6.1] - 2026-11-04
 
 ### Documentation

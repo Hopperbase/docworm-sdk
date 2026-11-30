@@ -108,6 +108,31 @@ describe("client REST requests", () => {
     expect(headers["Authorization"]).toBeUndefined();
   });
 
+  it("sends X-API-KEY and no Authorization for a dw_dev_ key", async () => {
+    const calls = stubFetch(() =>
+      jsonResponse({
+        fileId: "file-1",
+        status: "ready",
+        ready: true,
+        filename: "report.pdf",
+        totalPages: 1,
+        processedPages: 1,
+        progressPct: 100,
+      }),
+    );
+    const client = new DocWorm({
+      apiKey: "dw_dev_test",
+      baseUrl: "https://api.example.test",
+    });
+
+    await client.getDocumentStatus("file-1");
+
+    expect(calls).toHaveLength(1);
+    const headers = requestHeaders(calls[0].init);
+    expect(headers["X-API-KEY"]).toBe("dw_dev_test");
+    expect(headers["Authorization"]).toBeUndefined();
+  });
+
   it("sends Bearer and no X-API-KEY for a plain token", async () => {
     const calls = stubFetch(() =>
       jsonResponse({

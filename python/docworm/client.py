@@ -1,5 +1,5 @@
 """
-DocWorm Python SDK (0.6.1).
+DocWorm Python SDK (0.7.0).
 
 Thin client over the DocWorm REST API plus the chat streams (WebSocket and
 SSE). Covers documents, chats, reasoning RAG queries, codegen, tables, models,
@@ -14,15 +14,18 @@ Configuration priority (highest first):
   2. Environment variables (DOCWORM_API_KEY, DOCWORM_URL)
   3. config.yaml file (optional, see project root)
 
-Auth accepts a DocWorm API key (dw_live_...), sent as ``X-API-KEY: <key>``
-with no Authorization header, or a bearer token, sent as
-``Authorization: Bearer <token>``.
+Auth accepts a DocWorm API key (dw_live_, dw_dev_, dw_stage_...), sent as
+``X-API-KEY: <key>`` with no Authorization header, or a bearer token, sent
+as ``Authorization: Bearer <token>``.
 """
 
 import json
 import logging
 import os
-from typing import Any, AsyncGenerator, BinaryIO, Optional, Union
+import re
+import time
+from pathlib import Path
+from typing import Any, AsyncGenerator, BinaryIO, Callable, Optional, Union
 from urllib.parse import quote
 
 import httpx
@@ -36,10 +39,12 @@ from .models import (
     CodegenResponse,
     DocumentStatus,
     ExcelSheetPreview,
+    Folder,
     IndexResponse,
     Message,
     PageContent,
     PageInfo,
+    Project,
     QueryResponse,
     Skill,
     TreeNode,
@@ -48,7 +53,9 @@ from .models import (
     _usage_from_dict,
     cited_node_from_dict,
     document_status_from_dict,
+    folder_from_dict,
     message_from_dict,
+    project_from_dict,
     tree_node_from_dict,
 )
 
@@ -160,7 +167,7 @@ class DocWorm:
         self.api_key = cfg["api_key"]
         if not self.api_key:
             self._headers = {}
-        elif self.api_key.startswith("dw_live_"):
+        elif self.api_key.startswith("dw_"):
             self._headers = {"X-API-KEY": self.api_key}
         else:
             self._headers = {"Authorization": f"Bearer {self.api_key}"}
@@ -206,8 +213,9 @@ class DocWorm:
         return f"{base}{path}"
 
     def _ws_auth_frame(self) -> dict:
-        # dw_live_ keys go in api_key; bearer tokens go in token.
-        if (self.api_key or "").startswith("dw_live_"):
+        # dw_ keys (dw_live_, dw_dev_, dw_stage_) go in api_key; bearer
+        # tokens go in token.
+        if (self.api_key or "").startswith("dw_"):
             return {"type": "auth", "api_key": self.api_key}
         return {"type": "auth", "token": self.api_key}
 
@@ -1259,9 +1267,17 @@ class DocWorm:
         session_id: Optional[str] = None,
         message_id: Optional[str] = None,
         root_collection: Optional[str] = None,
+        folder_id: Optional[str] = None,
+        project_id: Optional[str] = None,
+        model: Optional[str] = None,
+        timeout: float = 600,
     ) -> QueryResponse:
         """
         Reasoning RAG query over indexed documents.
+
+        Provide at most one scope: file_id/file_ids, folder_id, or
+        project_id. Supplying more than one raises ``ValueError`` client-side,
+        mirroring the backend's 400.
 
         Args:
             query_text: The query string.
@@ -1272,10 +1288,22 @@ class DocWorm:
             session_id: Session ID for conversation continuity.
             message_id: Message ID the answer attaches to (enables persistence).
             root_collection: Firestore root collection override.
+            folder_id: Query an indexed folder.
+            project_id: Query a project.
+            model: Model override for this query.
+            timeout: HTTP timeout in seconds.
 
         Returns:
             QueryResponse with answer, citations, and reasoning traces.
         """
+        has_files = bool(file_id or file_ids)
+        has_folder = bool(folder_id)
+        has_project = bool(project_id)
+        if sum([has_files, has_folder, has_project]) > 1:
+            raise ValueError(
+                "Provide at most one of file_id/file_ids, folder_id, or project_id"
+            )
+
         body: dict = {"query": query_text}
         if file_id:
             body["file_id"] = file_id
@@ -1291,12 +1319,18 @@ class DocWorm:
             body["messageId"] = message_id
         if root_collection:
             body["rootCollection"] = root_collection
+        if folder_id:
+            body["folderId"] = folder_id
+        if project_id:
+            body["projectId"] = project_id
+        if model:
+            body["model"] = model
 
         resp = httpx.post(
             f"{self.base_url}/v1/query",
             json=body,
             headers=self._headers,
-            timeout=300,
+            timeout=timeout,
         )
         resp.raise_for_status()
         d = resp.json()
@@ -1326,6 +1360,251 @@ class DocWorm:
             json=body,
             headers=self._headers,
             timeout=30,
+        )
+        resp.raise_for_status()
+        return resp.json()
+
+    # ════════════════════════════════════════════════════════════════════════
+    # FOLDERS AND PROJECTS
+    # ════════════════════════════════════════════════════════════════════════
+
+    def create_folder(self, name: str, description: str = "") -> Folder:
+        """Create one folder owned by the caller (``POST /v1/folders``)."""
+        resp = httpx.post(
+            f"{self.base_url}/v1/folders",
+            json={"name": name, "description": description},
+            headers=self._headers,
+            timeout=60,
+        )
+        resp.raise_for_status()
+        return folder_from_dict(resp.json().get("folder") or {})
+
+    def get_folder(self, folder_id: str) -> Folder:
+        """Fetch one folder and its uploaded archive rows."""
+        resp = httpx.get(
+            f"{self.base_url}/v1/folders/{quote(folder_id)}",
+            headers=self._headers,
+            timeout=60,
+        )
+        resp.raise_for_status()
+        d = resp.json()
+        data = dict(d.get("folder") or {})
+        data["archives"] = d.get("archives") or []
+        return folder_from_dict(data)
+
+    def list_folders(self) -> list[Folder]:
+        """List the caller's folders, newest first."""
+        resp = httpx.get(
+            f"{self.base_url}/v1/folders",
+            headers=self._headers,
+            timeout=60,
+        )
+        resp.raise_for_status()
+        return [folder_from_dict(d) for d in (resp.json().get("folders") or [])]
+
+    def rename_folder(self, folder_id: str, name: str) -> Folder:
+        """Rename one folder the caller owns (``PUT /v1/folders/{id}``)."""
+        resp = httpx.put(
+            f"{self.base_url}/v1/folders/{quote(folder_id)}",
+            json={"name": name},
+            headers=self._headers,
+            timeout=60,
+        )
+        resp.raise_for_status()
+        return folder_from_dict(resp.json().get("folder") or {})
+
+    @staticmethod
+    def _archive_content_type(name: str) -> str:
+        lower = name.lower()
+        if lower.endswith((".tar.gz", ".tgz")):
+            return "application/gzip"
+        if lower.endswith(".zip"):
+            return "application/zip"
+        if lower.endswith(".tar"):
+            return "application/x-tar"
+        if lower.endswith(".jsonl"):
+            return "application/x-ndjson"
+        return "application/octet-stream"
+
+    def upload_folder_archive(
+        self,
+        folder_id: str,
+        path: Union[str, os.PathLike],
+        content_type: Optional[str] = None,
+    ) -> dict:
+        """Upload one archive into a folder.
+
+        Requests a signed PUT URL and streams the file to it; deployments
+        without signed URLs fall back to multipart ``POST /upload``.
+
+        The signed URL is a bearer capability. It is never logged or printed
+        here; it is only returned to the caller in the response dict.
+        """
+        archive_path = Path(path)
+        if not archive_path.is_file():
+            raise FileNotFoundError(f"archive not found: {archive_path}")
+        raw_name = archive_path.name
+        name = re.sub(r"[^A-Za-z0-9._-]", "_", raw_name).strip("._-")
+        if not name:
+            raise ValueError(f"archive name is empty after normalization: {raw_name!r}")
+
+        if content_type is None:
+            content_type = self._archive_content_type(name)
+
+        size = archive_path.stat().st_size
+        resp = httpx.post(
+            f"{self.base_url}/v1/folders/{quote(folder_id)}/uploads",
+            json={"filenames": [name], "content_type": content_type},
+            headers=self._headers,
+            timeout=60,
+        )
+        resp.raise_for_status()
+        uploads = resp.json().get("uploads") or []
+        entry = uploads[0] if uploads else {}
+
+        signed_url = entry.get("url") or ""
+        if signed_url:
+            with archive_path.open("rb") as handle:
+                put_resp = httpx.put(
+                    signed_url,
+                    content=handle,
+                    headers={"Content-Type": content_type},
+                    timeout=httpx.Timeout(600.0, read=600.0),
+                )
+                put_resp.raise_for_status()
+        else:
+            with archive_path.open("rb") as handle:
+                upload_resp = httpx.post(
+                    f"{self.base_url}/v1/folders/{quote(folder_id)}/upload",
+                    files={"file": (name, handle, content_type)},
+                    headers=self._headers,
+                    timeout=600.0,
+                )
+                upload_resp.raise_for_status()
+                uploaded = upload_resp.json() or {}
+                entry = {**entry, **uploaded}
+
+        result = dict(entry)
+        result.update(
+            {
+                "filename": entry.get("filename") or name,
+                "path": entry.get("path") or "",
+                "size": size,
+            }
+        )
+        return result
+
+    def index_folder(self, folder_id: str, force: bool = False) -> dict:
+        """Dispatch (or report) one folder archive index build."""
+        resp = httpx.post(
+            f"{self.base_url}/v1/folders/{quote(folder_id)}/index",
+            params={"force": "true"} if force else None,
+            headers=self._headers,
+            timeout=60,
+        )
+        resp.raise_for_status()
+        return resp.json()
+
+    def wait_for_folder(
+        self,
+        folder_id: str,
+        timeout: float = 3600,
+        poll_interval: float = 5,
+        on_progress: Optional[Callable[[Folder], None]] = None,
+    ) -> Folder:
+        """Poll one folder until its index build is ready.
+
+        Raises:
+            RuntimeError: the index build failed.
+            TimeoutError: ``timeout`` elapsed before the build became ready.
+        """
+        deadline = time.monotonic() + timeout
+        while True:
+            folder = self.get_folder(folder_id)
+            if on_progress is not None:
+                on_progress(folder)
+            if folder.index_status == "ready":
+                return folder
+            if folder.index_status == "failed":
+                raise RuntimeError(f"folder index failed: {folder.error}")
+            if time.monotonic() >= deadline:
+                raise TimeoutError(
+                    f"folder {folder_id} not ready after {timeout}s "
+                    f"(index_status={folder.index_status!r})"
+                )
+            time.sleep(poll_interval)
+
+    # Alias kept so either name resolves to the same poll loop.
+    wait_for_folder_index = wait_for_folder
+
+    def warm_folder(self, folder_id: str, timeout: float = 360.0) -> dict:
+        """Warm a ready folder workspace (``POST /v1/folders/{id}/warm``)."""
+        resp = httpx.post(
+            f"{self.base_url}/v1/folders/{quote(folder_id)}/warm",
+            headers=self._headers,
+            timeout=timeout,
+        )
+        resp.raise_for_status()
+        return resp.json()
+
+    def delete_folder(self, folder_id: str) -> dict:
+        """Delete one folder the caller owns."""
+        resp = httpx.delete(
+            f"{self.base_url}/v1/folders/{quote(folder_id)}",
+            headers=self._headers,
+            timeout=60,
+        )
+        resp.raise_for_status()
+        return resp.json()
+
+    def create_project(
+        self,
+        name: str,
+        description: str = "",
+        folder_ids: Optional[list[str]] = None,
+        allow_cross_project_share: bool = False,
+    ) -> Project:
+        """Create one project (``POST /v1/projects``)."""
+        resp = httpx.post(
+            f"{self.base_url}/v1/projects",
+            json={
+                "name": name,
+                "description": description,
+                "folder_ids": list(folder_ids or []),
+                "allow_cross_project_share": bool(allow_cross_project_share),
+            },
+            headers=self._headers,
+            timeout=60,
+        )
+        resp.raise_for_status()
+        return project_from_dict(resp.json().get("project") or {})
+
+    def get_project(self, project_id: str) -> Project:
+        """Fetch one project (``GET /v1/projects/{id}``)."""
+        resp = httpx.get(
+            f"{self.base_url}/v1/projects/{quote(project_id)}",
+            headers=self._headers,
+            timeout=60,
+        )
+        resp.raise_for_status()
+        return project_from_dict(resp.json().get("project") or {})
+
+    def list_projects(self) -> list[Project]:
+        """List the caller's projects."""
+        resp = httpx.get(
+            f"{self.base_url}/v1/projects",
+            headers=self._headers,
+            timeout=60,
+        )
+        resp.raise_for_status()
+        return [project_from_dict(d) for d in (resp.json().get("projects") or [])]
+
+    def delete_project(self, project_id: str) -> dict:
+        """Delete one project the caller owns."""
+        resp = httpx.delete(
+            f"{self.base_url}/v1/projects/{quote(project_id)}",
+            headers=self._headers,
+            timeout=60,
         )
         resp.raise_for_status()
         return resp.json()
