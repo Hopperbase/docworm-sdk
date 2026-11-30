@@ -7,10 +7,12 @@ from .models import (
     CodegenResponse,
     DocumentStatus,
     ExcelSheetPreview,
+    Folder,
     IndexResponse,
     Message,
     PageContent,
     PageInfo,
+    Project,
     QueryResponse,
     Skill,
     TreeNode,
@@ -18,7 +20,7 @@ from .models import (
     UsageInfo,
 )
 
-__version__ = "0.6.1"
+__version__ = "0.7.0"
 
 __all__ = [
     "DocWorm",
@@ -29,8 +31,10 @@ __all__ = [
     "CodegenResponse",
     "DocumentStatus",
     "ExcelSheetPreview",
+    "Folder",
     "IndexResponse",
     "Message",
+    "Project",
     "PageContent",
     "PageInfo",
     "QueryResponse",
