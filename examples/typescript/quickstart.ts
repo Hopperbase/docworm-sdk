@@ -2,13 +2,13 @@
  * DocWorm TypeScript SDK — Quick Start Example
  *
  * Usage:
- *   npm install @docworm/sdk
+ *   npm install docworm
  *   export DOCWORM_API_KEY=your-api-key
  *   export DOCWORM_URL=https://docworm.web.app  # optional
  *   npx tsx examples/typescript/quickstart.ts
  */
 
-import { DocWorm } from "@docworm/sdk";
+import { DocWorm } from "docworm";
 import { readFileSync } from "fs";
 
 // Credentials come from the environment; DOCWORM_URL is optional.

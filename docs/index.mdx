@@ -27,10 +27,10 @@ pip install docworm
 <Tab title="TypeScript">
 
 ```bash
-npm install @docworm/sdk
+npm install docworm
 ```
 
-`@docworm/sdk` installs the `ws` dependency automatically for WebSocket streaming fallback.
+`docworm` installs the `ws` dependency automatically for WebSocket streaming fallback.
 
 </Tab>
 </Tabs>
@@ -54,7 +54,7 @@ print(answer.answer)
 ```
 
 ```ts TypeScript
-import { DocWorm } from "@docworm/sdk";
+import { DocWorm } from "docworm";
 
 const client = new DocWorm({ apiKey: "dw_live_..." }); // or DOCWORM_API_KEY
 

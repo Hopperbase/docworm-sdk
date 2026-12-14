@@ -1,7 +1,7 @@
 {
 	"schemaVersion": "2.0",
 	"id": 0,
-	"name": "@docworm/sdk",
+	"name": "docworm",
 	"variant": "project",
 	"kind": 1,
 	"flags": {},
@@ -128,7 +128,7 @@
 										"type": "reference",
 										"target": 394,
 										"name": "DocWormConfig",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									},
 									"defaultValue": "{}"
 								}
@@ -137,7 +137,7 @@
 								"type": "reference",
 								"target": 1,
 								"name": "DocWorm",
-								"package": "@docworm/sdk"
+								"package": "docworm"
 							}
 						}
 					]
@@ -863,7 +863,7 @@
 												"type": "reference",
 												"target": 534,
 												"name": "ChatStreamOptions",
-												"package": "@docworm/sdk"
+												"package": "docworm"
 											},
 											{
 												"type": "union",
@@ -896,7 +896,7 @@
 										"type": "reference",
 										"target": 523,
 										"name": "ChatEvent",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "AsyncGenerator",
@@ -1035,7 +1035,7 @@
 										"type": "reference",
 										"target": 523,
 										"name": "ChatEvent",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "AsyncGenerator",
@@ -1189,7 +1189,7 @@
 										"type": "reference",
 										"target": 532,
 										"name": "ChatReconnectSseOptions",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								}
 							],
@@ -1205,7 +1205,7 @@
 										"type": "reference",
 										"target": 523,
 										"name": "ChatEvent",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "AsyncGenerator",
@@ -1349,7 +1349,7 @@
 										"type": "reference",
 										"target": 534,
 										"name": "ChatStreamOptions",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								}
 							],
@@ -1365,7 +1365,7 @@
 										"type": "reference",
 										"target": 523,
 										"name": "ChatEvent",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "AsyncGenerator",
@@ -1509,7 +1509,7 @@
 										"type": "reference",
 										"target": 543,
 										"name": "ChatStreamSseOptions",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								}
 							],
@@ -1525,7 +1525,7 @@
 										"type": "reference",
 										"target": 523,
 										"name": "ChatEvent",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "AsyncGenerator",
@@ -1946,7 +1946,7 @@
 										"type": "reference",
 										"target": 470,
 										"name": "ChatInfo",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -3338,7 +3338,7 @@
 										"type": "reference",
 										"target": 565,
 										"name": "CodegenResponse",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -3428,7 +3428,7 @@
 										"type": "reference",
 										"target": 571,
 										"name": "Skill",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -3737,7 +3737,7 @@
 										"type": "reference",
 										"target": 470,
 										"name": "ChatInfo",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -4048,7 +4048,7 @@
 											"type": "reference",
 											"target": 431,
 											"name": "PageInfo",
-											"package": "@docworm/sdk"
+											"package": "docworm"
 										}
 									}
 								],
@@ -4155,7 +4155,7 @@
 										"type": "reference",
 										"target": 419,
 										"name": "DocumentStatus",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -4267,7 +4267,7 @@
 											"type": "reference",
 											"target": 456,
 											"name": "TreeNode",
-											"package": "@docworm/sdk"
+											"package": "docworm"
 										}
 									}
 								],
@@ -4358,7 +4358,7 @@
 										"type": "reference",
 										"target": 446,
 										"name": "ExcelPreview",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -4608,7 +4608,7 @@
 										"type": "reference",
 										"target": 520,
 										"name": "MessageList",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -4830,7 +4830,7 @@
 										"type": "reference",
 										"target": 442,
 										"name": "OriginalFile",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -4939,7 +4939,7 @@
 										"type": "reference",
 										"target": 434,
 										"name": "PageContent",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -5056,7 +5056,7 @@
 										"type": "reference",
 										"target": 438,
 										"name": "PageImage",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -5647,7 +5647,7 @@
 										"type": "reference",
 										"target": 404,
 										"name": "IndexResponse",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -5740,7 +5740,7 @@
 										"type": "reference",
 										"target": 409,
 										"name": "IndexBatchResponse",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -5896,7 +5896,7 @@
 										"type": "reference",
 										"target": 404,
 										"name": "IndexResponse",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -6819,7 +6819,7 @@
 										"type": "reference",
 										"target": 557,
 										"name": "QueryOptions",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								}
 							],
@@ -6835,7 +6835,7 @@
 										"type": "reference",
 										"target": 550,
 										"name": "QueryResponse",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -7137,7 +7137,7 @@
 										"type": "reference",
 										"target": 21,
 										"name": "T",
-										"package": "@docworm/sdk",
+										"package": "docworm",
 										"refersToTypeParameter": true
 									}
 								],
@@ -7984,7 +7984,7 @@
 										"type": "reference",
 										"target": 413,
 										"name": "RetryFailedResponse",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -9208,7 +9208,7 @@
 										"type": "reference",
 										"target": 399,
 										"name": "UploadResponse",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -9516,7 +9516,7 @@
 										"type": "reference",
 										"target": 404,
 										"name": "IndexResponse",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -9707,7 +9707,7 @@
 										"type": "reference",
 										"target": 419,
 										"name": "DocumentStatus",
-										"package": "@docworm/sdk"
+										"package": "docworm"
 									}
 								],
 								"name": "Promise",
@@ -9887,7 +9887,7 @@
 								"type": "reference",
 								"target": 387,
 								"name": "DocWormError",
-								"package": "@docworm/sdk"
+								"package": "docworm"
 							},
 							"overwrites": {
 								"type": "reference",
@@ -10152,7 +10152,7 @@
 						"type": "reference",
 						"target": 479,
 						"name": "Citation",
-						"package": "@docworm/sdk"
+						"package": "docworm"
 					}
 				},
 				{
@@ -10329,7 +10329,7 @@
 						"type": "reference",
 						"target": 531,
 						"name": "ChatEventType",
-						"package": "@docworm/sdk"
+						"package": "docworm"
 					}
 				},
 				{
@@ -10368,7 +10368,7 @@
 						"type": "reference",
 						"target": 499,
 						"name": "TokenUsage",
-						"package": "@docworm/sdk"
+						"package": "docworm"
 					}
 				}
 			],
@@ -10440,7 +10440,7 @@
 							"type": "reference",
 							"target": 467,
 							"name": "ChatAttachment",
-							"package": "@docworm/sdk"
+							"package": "docworm"
 						}
 					}
 				},
@@ -12852,7 +12852,7 @@
 							"type": "reference",
 							"target": 450,
 							"name": "ExcelSheetPreview",
-							"package": "@docworm/sdk"
+							"package": "docworm"
 						}
 					}
 				}
@@ -13497,7 +13497,7 @@
 							"type": "reference",
 							"target": 479,
 							"name": "Citation",
-							"package": "@docworm/sdk"
+							"package": "docworm"
 						}
 					}
 				},
@@ -13853,7 +13853,7 @@
 						"type": "reference",
 						"target": 499,
 						"name": "TokenUsage",
-						"package": "@docworm/sdk"
+						"package": "docworm"
 					}
 				}
 			],
@@ -13957,7 +13957,7 @@
 							"type": "reference",
 							"target": 505,
 							"name": "Message",
-							"package": "@docworm/sdk"
+							"package": "docworm"
 						}
 					}
 				}
@@ -14771,7 +14771,7 @@
 							"type": "reference",
 							"target": 479,
 							"name": "Citation",
-							"package": "@docworm/sdk"
+							"package": "docworm"
 						}
 					}
 				},
@@ -15513,7 +15513,7 @@
 							"type": "reference",
 							"target": 456,
 							"name": "TreeNode",
-							"package": "@docworm/sdk"
+							"package": "docworm"
 						}
 					}
 				},
@@ -16048,7 +16048,7 @@
 			]
 		}
 	],
-	"packageName": "@docworm/sdk",
+	"packageName": "docworm",
 	"readme": [
 		{
 			"kind": "text",
@@ -16064,7 +16064,7 @@
 		},
 		{
 			"kind": "code",
-			"text": "```bash\nnpm install @docworm/sdk\n```"
+			"text": "```bash\nnpm install docworm\n```"
 		},
 		{
 			"kind": "text",
@@ -16080,7 +16080,7 @@
 		},
 		{
 			"kind": "code",
-			"text": "```typescript\nimport { DocWorm } from \"@docworm/sdk\";\n\nconst client = new DocWorm({\n  apiKey: \"dw_live_...\", // or DOCWORM_API_KEY env var\n});\n\n// Upload and index a document\nconst upload = await client.upload(file);\nawait client.index(upload.file_id);\nawait client.waitForIndexing(upload.file_id);\n\n// Create a chat and attach documents\nawait client.createChat(\"my-chat\", { display_name: \"My Chat\" });\nawait client.attachDocuments(\"my-chat\", [upload.file_id]);\n\n// Stream a chat turn over SSE\nfor await (const event of client.chatStreamSse(\"my-chat\", \"What does the document say?\")) {\n  if (event.type === \"answer\") process.stdout.write(event.text!);\n  else if (event.type === \"citation\")\n    console.log(`\\nSource: ${event.citation!.filename} p.${event.citation!.start_page}`);\n  else if (event.type === \"done\") console.log(\"\\nDone\");\n}\n```"
+			"text": "```typescript\nimport { DocWorm } from \"docworm\";\n\nconst client = new DocWorm({\n  apiKey: \"dw_live_...\", // or DOCWORM_API_KEY env var\n});\n\n// Upload and index a document\nconst upload = await client.upload(file);\nawait client.index(upload.file_id);\nawait client.waitForIndexing(upload.file_id);\n\n// Create a chat and attach documents\nawait client.createChat(\"my-chat\", { display_name: \"My Chat\" });\nawait client.attachDocuments(\"my-chat\", [upload.file_id]);\n\n// Stream a chat turn over SSE\nfor await (const event of client.chatStreamSse(\"my-chat\", \"What does the document say?\")) {\n  if (event.type === \"answer\") process.stdout.write(event.text!);\n  else if (event.type === \"citation\")\n    console.log(`\\nSource: ${event.citation!.filename} p.${event.citation!.start_page}`);\n  else if (event.type === \"done\") console.log(\"\\nDone\");\n}\n```"
 		},
 		{
 			"kind": "text",
@@ -16336,7 +16336,7 @@
 		},
 		{
 			"kind": "code",
-			"text": "```typescript\nimport { DocWormError } from \"@docworm/sdk\";\n\ntry {\n  await client.getChat(\"my-chat\");\n} catch (e) {\n  if (e instanceof DocWormError) {\n    if (e.status === 404) console.log(\"Chat not found\");\n    else if (e.status === 401) console.log(\"Invalid credentials\");\n    else console.log(`HTTP ${e.status}: ${e.body}`);\n  }\n}\n```"
+			"text": "```typescript\nimport { DocWormError } from \"docworm\";\n\ntry {\n  await client.getChat(\"my-chat\");\n} catch (e) {\n  if (e instanceof DocWormError) {\n    if (e.status === 404) console.log(\"Chat not found\");\n    else if (e.status === 401) console.log(\"Invalid credentials\");\n    else console.log(`HTTP ${e.status}: ${e.body}`);\n  }\n}\n```"
 		},
 		{
 			"kind": "text",
@@ -16369,2642 +16369,2642 @@
 	],
 	"symbolIdMap": {
 		"0": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/index.ts",
 			"qualifiedName": ""
 		},
 		"1": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm"
 		},
 		"2": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.__constructor"
 		},
 		"3": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm"
 		},
 		"4": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "config"
 		},
 		"19": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.rawRequest"
 		},
 		"20": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.rawRequest"
 		},
 		"21": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "T"
 		},
 		"22": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "method"
 		},
 		"23": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "path"
 		},
 		"24": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"25": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"26": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.params"
 		},
 		"27": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.json"
 		},
 		"28": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.timeout"
 		},
 		"40": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.upload"
 		},
 		"41": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.upload"
 		},
 		"42": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file"
 		},
 		"43": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"44": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"45": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.filename"
 		},
 		"46": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.file_id"
 		},
 		"47": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.project_id"
 		},
 		"48": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.chat_id"
 		},
 		"49": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.folder_id"
 		},
 		"50": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.index"
 		},
 		"51": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.index"
 		},
 		"52": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"53": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"54": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"55": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.project_id"
 		},
 		"56": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.chat_id"
 		},
 		"57": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.folder_id"
 		},
 		"58": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.file"
 		},
 		"59": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.filename"
 		},
 		"60": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.uploadAndIndex"
 		},
 		"61": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.uploadAndIndex"
 		},
 		"62": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file"
 		},
 		"63": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"64": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"65": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.filename"
 		},
 		"66": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.file_id"
 		},
 		"67": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.project_id"
 		},
 		"68": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.chat_id"
 		},
 		"69": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.folder_id"
 		},
 		"70": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.indexJson"
 		},
 		"71": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.indexJson"
 		},
 		"72": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"73": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "tree"
 		},
 		"74": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "filename"
 		},
 		"75": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.indexBatch"
 		},
 		"76": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.indexBatch"
 		},
 		"77": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_ids"
 		},
 		"78": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.retryFailedPages"
 		},
 		"79": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.retryFailedPages"
 		},
 		"80": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"81": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.cancelIndexing"
 		},
 		"82": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.cancelIndexing"
 		},
 		"83": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_ids"
 		},
 		"84": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"85": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.cancelled"
 		},
 		"86": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.resetIndex"
 		},
 		"87": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.resetIndex"
 		},
 		"88": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"89": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"90": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.reset"
 		},
 		"91": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getDocumentStatus"
 		},
 		"92": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getDocumentStatus"
 		},
 		"93": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"94": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.waitForIndexing"
 		},
 		"95": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.waitForIndexing"
 		},
 		"96": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"97": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"98": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"99": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.timeout"
 		},
 		"100": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.interval"
 		},
 		"101": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.listDocuments"
 		},
 		"102": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.listDocuments"
 		},
 		"103": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.deleteDocument"
 		},
 		"104": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.deleteDocument"
 		},
 		"105": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"106": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"107": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.status"
 		},
 		"108": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.deleteFile"
 		},
 		"109": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.deleteFile"
 		},
 		"110": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"111": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"112": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.status"
 		},
 		"113": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.reprocessDocument"
 		},
 		"114": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.reprocessDocument"
 		},
 		"115": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"116": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"117": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.status"
 		},
 		"118": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.file_id"
 		},
 		"119": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getDocumentTree"
 		},
 		"120": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getDocumentTree"
 		},
 		"121": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"122": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "download"
 		},
 		"123": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getNodeMap"
 		},
 		"124": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getNodeMap"
 		},
 		"125": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"126": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "download"
 		},
 		"127": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getDocumentPages"
 		},
 		"128": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getDocumentPages"
 		},
 		"129": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"130": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getPageContent"
 		},
 		"131": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getPageContent"
 		},
 		"132": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"133": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "page_num"
 		},
 		"134": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getPageImage"
 		},
 		"135": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getPageImage"
 		},
 		"136": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"137": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "page_num"
 		},
 		"138": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getOriginal"
 		},
 		"139": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getOriginal"
 		},
 		"140": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"141": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getExcelPreview"
 		},
 		"142": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getExcelPreview"
 		},
 		"143": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"144": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.createChat"
 		},
 		"145": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.createChat"
 		},
 		"146": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"147": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"148": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"149": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.title"
 		},
 		"150": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.display_name"
 		},
 		"151": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.project_id"
 		},
 		"152": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.model"
 		},
 		"153": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.listChats"
 		},
 		"154": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.listChats"
 		},
 		"155": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getChat"
 		},
 		"156": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getChat"
 		},
 		"157": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"158": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.updateChat"
 		},
 		"159": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.updateChat"
 		},
 		"160": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"161": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "fields"
 		},
 		"162": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"163": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.title"
 		},
 		"164": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.display_name"
 		},
 		"165": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.model"
 		},
 		"166": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.deleteChat"
 		},
 		"167": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.deleteChat"
 		},
 		"168": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"169": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"170": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.status"
 		},
 		"171": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.attachDocuments"
 		},
 		"172": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.attachDocuments"
 		},
 		"173": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"174": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_ids"
 		},
 		"175": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"176": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.chat_id"
 		},
 		"177": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.attachments"
 		},
 		"178": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.detachDocument"
 		},
 		"179": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.detachDocument"
 		},
 		"180": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"181": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"182": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"183": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.status"
 		},
 		"184": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.registerChatFile"
 		},
 		"185": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.registerChatFile"
 		},
 		"186": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "body"
 		},
 		"187": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"188": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.name"
 		},
 		"189": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.gcsPath"
 		},
 		"190": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.chatId"
 		},
 		"191": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.fileId"
 		},
 		"192": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.title"
 		},
 		"193": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.projectId"
 		},
 		"194": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.size"
 		},
 		"195": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.mimeType"
 		},
 		"196": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"197": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.fileId"
 		},
 		"198": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.id"
 		},
 		"199": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getMessages"
 		},
 		"200": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getMessages"
 		},
 		"201": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"202": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"203": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"204": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.limit"
 		},
 		"205": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.parent_limit"
 		},
 		"206": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.before"
 		},
 		"207": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.before_id"
 		},
 		"208": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.saveMessage"
 		},
 		"209": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.saveMessage"
 		},
 		"210": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"211": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "body"
 		},
 		"212": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"213": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.role"
 		},
 		"214": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.content"
 		},
 		"215": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.attached_docs"
 		},
 		"216": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.parent_msg_id"
 		},
 		"217": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.reasoning_content"
 		},
 		"218": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.citations"
 		},
 		"219": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.usage"
 		},
 		"220": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"221": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.msg_id"
 		},
 		"222": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.editMessage"
 		},
 		"223": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.editMessage"
 		},
 		"224": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"225": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "msg_id"
 		},
 		"226": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "message"
 		},
 		"227": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "content"
 		},
 		"228": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.updateMessage"
 		},
 		"229": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.updateMessage"
 		},
 		"230": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"231": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "msg_id"
 		},
 		"232": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "fields"
 		},
 		"233": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.deleteMessage"
 		},
 		"234": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.deleteMessage"
 		},
 		"235": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"236": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "msg_id"
 		},
 		"237": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.cancelChatMessage"
 		},
 		"238": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.cancelChatMessage"
 		},
 		"239": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"240": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "msg_id"
 		},
 		"241": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.retryChatMessage"
 		},
 		"242": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.retryChatMessage"
 		},
 		"243": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"244": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "msg_id"
 		},
 		"245": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "message"
 		},
 		"246": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getRunArtifact"
 		},
 		"247": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getRunArtifact"
 		},
 		"248": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"249": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "msg_id"
 		},
 		"250": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "artifact_id"
 		},
 		"251": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.diagnoseMessage"
 		},
 		"252": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.diagnoseMessage"
 		},
 		"253": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"254": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "msg_id"
 		},
 		"255": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.consolidateMemories"
 		},
 		"256": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.consolidateMemories"
 		},
 		"257": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"258": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "llm"
 		},
 		"259": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.downloadOutput"
 		},
 		"260": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.downloadOutput"
 		},
 		"261": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"262": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "session_id"
 		},
 		"263": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "filename"
 		},
 		"264": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.generateTitle"
 		},
 		"265": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.generateTitle"
 		},
 		"266": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "prompt"
 		},
 		"281": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.chatStream"
 		},
 		"282": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.chatStream"
 		},
 		"283": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"284": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "message"
 		},
 		"285": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"286": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.chatReconnect"
 		},
 		"287": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.chatReconnect"
 		},
 		"288": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"289": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "msg_id"
 		},
 		"290": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "last_seq"
 		},
 		"291": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.chatInterrupt"
 		},
 		"292": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.chatInterrupt"
 		},
 		"293": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"294": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "message"
 		},
 		"295": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"304": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.chatStreamSse"
 		},
 		"305": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.chatStreamSse"
 		},
 		"306": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chatId"
 		},
 		"307": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "message"
 		},
 		"308": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "opts"
 		},
 		"309": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.chatReconnectSse"
 		},
 		"310": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.chatReconnectSse"
 		},
 		"311": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chatId"
 		},
 		"312": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "msgId"
 		},
 		"313": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "lastSeq"
 		},
 		"314": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "opts"
 		},
 		"315": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.query"
 		},
 		"316": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.query"
 		},
 		"317": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "query_text"
 		},
 		"318": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"319": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.cancelQuery"
 		},
 		"320": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.cancelQuery"
 		},
 		"321": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "session_id"
 		},
 		"322": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "message_id"
 		},
 		"323": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "root_collection"
 		},
 		"324": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"325": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.status"
 		},
 		"326": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.codegenHealth"
 		},
 		"327": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.codegenHealth"
 		},
 		"328": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.generateCode"
 		},
 		"329": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.generateCode"
 		},
 		"330": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "body"
 		},
 		"331": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"332": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.chat_id"
 		},
 		"333": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.file_id"
 		},
 		"334": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.task"
 		},
 		"335": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.prompt"
 		},
 		"336": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.output_hint"
 		},
 		"337": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.entity_context"
 		},
 		"338": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.exhaustive"
 		},
 		"339": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.artifact_name"
 		},
 		"340": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.listCodes"
 		},
 		"341": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.listCodes"
 		},
 		"342": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"343": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getCode"
 		},
 		"344": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getCode"
 		},
 		"345": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"346": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "code_id"
 		},
 		"347": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"348": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"349": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.version"
 		},
 		"350": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.latest"
 		},
 		"351": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.putCode"
 		},
 		"352": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.putCode"
 		},
 		"353": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"354": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "code_id"
 		},
 		"355": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "body"
 		},
 		"356": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"357": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.code"
 		},
 		"358": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.source"
 		},
 		"359": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.explanation"
 		},
 		"360": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.task"
 		},
 		"361": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "options"
 		},
 		"362": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"363": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.fork"
 		},
 		"364": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.version"
 		},
 		"365": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.predict"
 		},
 		"366": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.predict"
 		},
 		"367": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "body"
 		},
 		"368": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getArtifact"
 		},
 		"369": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getArtifact"
 		},
 		"370": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "chat_id"
 		},
 		"371": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "name"
 		},
 		"372": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.synthesizeTable"
 		},
 		"373": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.synthesizeTable"
 		},
 		"374": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"375": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "pages"
 		},
 		"376": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getToc"
 		},
 		"377": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.getToc"
 		},
 		"378": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "file_id"
 		},
 		"379": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type"
 		},
 		"380": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.toc"
 		},
 		"381": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "__type.table_groups"
 		},
 		"382": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.listModels"
 		},
 		"383": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.listModels"
 		},
 		"384": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.generateSkill"
 		},
 		"385": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWorm.generateSkill"
 		},
 		"386": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "prompt"
 		},
 		"387": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWormError"
 		},
 		"388": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWormError.__constructor"
 		},
 		"389": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWormError"
 		},
 		"390": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "status"
 		},
 		"391": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "body"
 		},
 		"392": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWormError.status"
 		},
 		"393": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/client.ts",
 			"qualifiedName": "DocWormError.body"
 		},
 		"394": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/config.ts",
 			"qualifiedName": "DocWormConfig"
 		},
 		"395": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/config.ts",
 			"qualifiedName": "DocWormConfig.base_url"
 		},
 		"396": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/config.ts",
 			"qualifiedName": "DocWormConfig.api_key"
 		},
 		"397": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/config.ts",
 			"qualifiedName": "DocWormConfig.apiKey"
 		},
 		"398": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/config.ts",
 			"qualifiedName": "DocWormConfig.baseUrl"
 		},
 		"399": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "UploadResponse"
 		},
 		"400": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "UploadResponse.status"
 		},
 		"401": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "UploadResponse.file_id"
 		},
 		"402": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "UploadResponse.filename"
 		},
 		"403": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "UploadResponse.gcs_raw_path"
 		},
 		"404": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "IndexResponse"
 		},
 		"405": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "IndexResponse.status"
 		},
 		"406": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "IndexResponse.file_id"
 		},
 		"407": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "IndexResponse.filename"
 		},
 		"408": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "IndexResponse.total_pages"
 		},
 		"409": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "IndexBatchResponse"
 		},
 		"410": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "IndexBatchResponse.queued"
 		},
 		"411": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "IndexBatchResponse.concurrency"
 		},
 		"412": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "IndexBatchResponse.results"
 		},
 		"413": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "RetryFailedResponse"
 		},
 		"414": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "RetryFailedResponse.status"
 		},
 		"415": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "RetryFailedResponse.file_id"
 		},
 		"416": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "RetryFailedResponse.retried_pages"
 		},
 		"417": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "RetryFailedResponse.enqueued"
 		},
 		"418": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "RetryFailedResponse.total_pages"
 		},
 		"419": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus"
 		},
 		"420": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus.fileId"
 		},
 		"421": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus.status"
 		},
 		"422": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus.ready"
 		},
 		"423": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus.filename"
 		},
 		"424": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus.totalPages"
 		},
 		"425": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus.processedPages"
 		},
 		"426": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus.progressPct"
 		},
 		"427": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus.error"
 		},
 		"428": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus.createdAt"
 		},
 		"429": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus.completedAt"
 		},
 		"430": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "DocumentStatus.treeVersion"
 		},
 		"431": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "PageInfo"
 		},
 		"432": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "PageInfo.page_num"
 		},
 		"433": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "PageInfo.status"
 		},
 		"434": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "PageContent"
 		},
 		"435": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "PageContent.page_num"
 		},
 		"436": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "PageContent.markdown"
 		},
 		"437": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "PageContent.status"
 		},
 		"438": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "PageImage"
 		},
 		"439": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "PageImage.content"
 		},
 		"440": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "PageImage.contentType"
 		},
 		"441": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "PageImage.totalPages"
 		},
 		"442": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "OriginalFile"
 		},
 		"443": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "OriginalFile.content"
 		},
 		"444": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "OriginalFile.contentType"
 		},
 		"445": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "OriginalFile.filename"
 		},
 		"446": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ExcelPreview"
 		},
 		"447": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ExcelPreview.fileId"
 		},
 		"448": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ExcelPreview.filename"
 		},
 		"449": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ExcelPreview.sheets"
 		},
 		"450": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ExcelSheetPreview"
 		},
 		"451": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ExcelSheetPreview.name"
 		},
 		"452": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ExcelSheetPreview.total_rows"
 		},
 		"453": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ExcelSheetPreview.total_cols"
 		},
 		"454": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ExcelSheetPreview.headers"
 		},
 		"455": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ExcelSheetPreview.preview_rows"
 		},
 		"456": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TreeNode"
 		},
 		"457": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TreeNode.node_id"
 		},
 		"458": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TreeNode.title"
 		},
 		"459": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TreeNode.summary"
 		},
 		"460": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TreeNode.text"
 		},
 		"461": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TreeNode.source_type"
 		},
 		"462": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TreeNode.section_type"
 		},
 		"463": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TreeNode.start_page"
 		},
 		"464": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TreeNode.end_page"
 		},
 		"465": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TreeNode.filename"
 		},
 		"466": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TreeNode.nodes"
 		},
 		"467": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatAttachment"
 		},
 		"468": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatAttachment.fileId"
 		},
 		"469": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatAttachment.filename"
 		},
 		"470": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatInfo"
 		},
 		"471": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatInfo.id"
 		},
 		"472": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatInfo.chatId"
 		},
 		"473": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatInfo.display_name"
 		},
 		"474": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatInfo.displayName"
 		},
 		"475": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatInfo.title"
 		},
 		"476": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatInfo.model"
 		},
 		"477": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatInfo.attachments"
 		},
 		"478": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatInfo.created_at"
 		},
 		"479": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation"
 		},
 		"480": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.node_id"
 		},
 		"481": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.title"
 		},
 		"482": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.start_page"
 		},
 		"483": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.end_page"
 		},
 		"484": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.filename"
 		},
 		"485": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.fileId"
 		},
 		"486": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.sheet_name"
 		},
 		"487": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.section_type"
 		},
 		"488": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.row_range"
 		},
 		"489": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.col_range"
 		},
 		"490": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.column_headers"
 		},
 		"491": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.source_type"
 		},
 		"492": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.snippet"
 		},
 		"493": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.image_urls"
 		},
 		"494": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.download_urls"
 		},
 		"495": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.table_id"
 		},
 		"496": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.table_description"
 		},
 		"497": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.tables"
 		},
 		"498": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Citation.images"
 		},
 		"499": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TokenUsage"
 		},
 		"500": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TokenUsage.prompt_tokens"
 		},
 		"501": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TokenUsage.completion_tokens"
 		},
 		"502": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TokenUsage.total_tokens"
 		},
 		"503": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TokenUsage.calls"
 		},
 		"504": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "TokenUsage.thinking_tokens"
 		},
 		"505": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message"
 		},
 		"506": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.msg_id"
 		},
 		"507": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.id"
 		},
 		"508": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.role"
 		},
 		"509": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.content"
 		},
 		"510": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.thinking"
 		},
 		"511": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.reasoning_content"
 		},
 		"512": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.citations"
 		},
 		"513": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.steps"
 		},
 		"514": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.actions"
 		},
 		"515": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.usage"
 		},
 		"516": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.attached_docs"
 		},
 		"517": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.parent_msg_id"
 		},
 		"518": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.status"
 		},
 		"519": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Message.created_at"
 		},
 		"520": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "MessageList"
 		},
 		"521": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "MessageList.messages"
 		},
 		"522": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "MessageList.has_more"
 		},
 		"523": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatEvent"
 		},
 		"524": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatEvent.type"
 		},
 		"525": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatEvent.text"
 		},
 		"526": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatEvent.citation"
 		},
 		"527": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatEvent.usage"
 		},
 		"528": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatEvent.error"
 		},
 		"529": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatEvent.msg_id"
 		},
 		"530": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatEvent.data"
 		},
 		"531": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatEventType"
 		},
 		"532": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatReconnectSseOptions"
 		},
 		"533": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatReconnectSseOptions.signal"
 		},
 		"534": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamOptions"
 		},
 		"535": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamOptions.attached_docs"
 		},
 		"536": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "__type"
 		},
 		"537": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "__type.id"
 		},
 		"538": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "__type.name"
 		},
 		"539": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamOptions.orchestration"
 		},
 		"540": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamOptions.parent_msg_id"
 		},
 		"541": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamOptions.retry_msg_id"
 		},
 		"542": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamOptions.base_msg_id"
 		},
 		"543": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamSseOptions"
 		},
 		"544": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamSseOptions.model"
 		},
 		"545": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamSseOptions.orchestration"
 		},
 		"546": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamSseOptions.parentMsgId"
 		},
 		"547": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamSseOptions.retryMsgId"
 		},
 		"548": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamSseOptions.baseMsgId"
 		},
 		"549": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "ChatStreamSseOptions.signal"
 		},
 		"550": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryResponse"
 		},
 		"551": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryResponse.answer"
 		},
 		"552": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryResponse.citations"
 		},
 		"553": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryResponse.reasoning_traces"
 		},
 		"554": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryResponse.sub_questions"
 		},
 		"555": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryResponse.nodes_retrieved"
 		},
 		"556": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryResponse.iterations"
 		},
 		"557": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryOptions"
 		},
 		"558": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryOptions.file_id"
 		},
 		"559": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryOptions.file_ids"
 		},
 		"560": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryOptions.include_images"
 		},
 		"561": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryOptions.inline_images"
 		},
 		"562": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryOptions.session_id"
 		},
 		"563": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryOptions.message_id"
 		},
 		"564": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "QueryOptions.root_collection"
 		},
 		"565": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "CodegenResponse"
 		},
 		"566": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "CodegenResponse.code_id"
 		},
 		"567": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "CodegenResponse.code"
 		},
 		"568": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "CodegenResponse.explanation"
 		},
 		"569": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "CodegenResponse.run_id"
 		},
 		"570": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "CodegenResponse.output"
 		},
 		"571": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Skill"
 		},
 		"572": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Skill.name"
 		},
 		"573": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Skill.description"
 		},
 		"574": {
-			"packageName": "@docworm/sdk",
+			"packageName": "docworm",
 			"packagePath": "src/types.ts",
 			"qualifiedName": "Skill.instruction"
 		}

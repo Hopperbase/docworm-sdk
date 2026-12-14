@@ -1,5 +1,5 @@
 {
-  "name": "@docworm/sdk",
+  "name": "docworm",
   "version": "0.7.0",
   "type": "module",
   "description": "DocWorm SDK \u2014 document indexing, knowledge graphs, reasoning RAG, and chat",

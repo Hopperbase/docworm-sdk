@@ -7,7 +7,7 @@ Full documentation: see the `docs/` folder at the repository root (Mintlify-powe
 ## Installation
 
 ```bash
-npm install @docworm/sdk
+npm install docworm
 ```
 
 The package installs the `ws` dependency automatically for WebSocket streaming
@@ -16,7 +16,7 @@ fallback on Node < 22.
 ## Quick Start
 
 ```typescript
-import { DocWorm } from "@docworm/sdk";
+import { DocWorm } from "docworm";
 
 const client = new DocWorm({
   apiKey: "dw_live_...", // or DOCWORM_API_KEY env var
@@ -255,7 +255,7 @@ await client.listModels();
 ## Error Handling
 
 ```typescript
-import { DocWormError } from "@docworm/sdk";
+import { DocWormError } from "docworm";
 
 try {
   await client.getChat("my-chat");

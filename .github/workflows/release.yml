@@ -1,4 +1,4 @@
-name: CI & PyPI Release
+name: CI & Release
 
 on:
   push:
@@ -81,3 +81,36 @@ jobs:
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           packages-dir: python/dist
+
+  publish-npm:
+    if: github.event_name == 'release'
+    needs: [python-tests, typescript-tests]
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: "https://registry.npmjs.org"
+      - name: Verify release tag matches package.json version
+        working-directory: typescript
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          PKG="$(node -p "require('./package.json').version")"
+          echo "release tag: ${TAG}  package: ${PKG}"
+          if [ "${TAG}" != "${PKG}" ]; then
+            echo "::error::Release tag ${GITHUB_REF_NAME} does not match typescript/package.json ${PKG}"
+            exit 1
+          fi
+      - name: Install and build
+        working-directory: typescript
+        run: |
+          npm ci || npm install
+          npm run build
+      - name: Publish to npm
+        working-directory: typescript
+        run: npm publish --provenance

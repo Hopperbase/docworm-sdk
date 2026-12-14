@@ -55,7 +55,7 @@ Every non-2xx response throws `DocWormError`, which carries the numeric `status`
 raw response `body`.
 
 ```ts
-import { DocWormError } from "@docworm/sdk";
+import { DocWormError } from "docworm";
 
 try {
   await client.getChat("my-chat");

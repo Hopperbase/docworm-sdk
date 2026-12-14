@@ -41,11 +41,11 @@ asyncio.run(main())
 ### TypeScript
 
 ```bash
-npm install @docworm/sdk
+npm install docworm
 ```
 
 ```typescript
-import { DocWorm } from "@docworm/sdk";
+import { DocWorm } from "docworm";
 
 const client = new DocWorm({ apiKey: "dw_live_..." }); // or DOCWORM_API_KEY env var
 const upload = await client.upload(file);
